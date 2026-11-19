@@ -9,12 +9,12 @@ result=obj.get_data()
 print(result)
 #Average caluctlator using class
 class Calculator:
-    def __init__(self,num1,num2,num3):
+    def __init__(self,num1,num2):
         self.num1=num1
         self.num2=num2
-        self.num3=num3
+        # self.num3=num3
     def CalculateAverage(self):
-        Average=(self.num1 + self.num2 + self.num3)/3
-        print(f"The average of 10, 20, and 30 is {Average}")
-obj=Calculator(10,20,30)
+        Average=(self.num1 + self.num2 )/2
+        print(f"The average of 10, 20 is {Average}")
+obj=Calculator(10,20)
 obj.CalculateAverage()
